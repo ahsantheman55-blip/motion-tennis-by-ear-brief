@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Motion Tennis by Ear: build brief for Codex</title>
+  <style>
+    body {
+      margin: 0 auto;
+      max-width: 44rem;
+      padding: 1.5rem 1.25rem 3rem;
+      background: #f6f0e4;
+      color: #1c1612;
+      font-family: Georgia, "Palatino Linotype", Palatino, "Times New Roman", serif;
+      font-size: 1.125rem;
+      line-height: 1.7;
+    }
+    h1, h2, h3 { color: #3b2218; line-height: 1.3; }
+    h1 { font-size: 2rem; margin: 0 0 0.75rem; }
+    h2 { font-size: 1.5rem; margin: 2.2rem 0 0.75rem; padding-top: 0.6rem; border-top: 1px solid #c4b59a; }
+    h3 { font-size: 1.2rem; margin: 1.4rem 0 0.4rem; }
+    p, ul, ol { margin: 0 0 1rem; }
+    ul, ol { padding-left: 1.25rem; }
+    li { margin: 0.4rem 0; }
+    label { display: block; margin: 0 0 0.4rem; }
+    textarea#brief-box {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 16rem;
+      margin: 0 0 1.5rem;
+      padding: 0.75rem;
+      border: 2px solid #3b2218;
+      border-radius: 0.25rem;
+      background: #fffdf8;
+      color: #1c1612;
+      font-family: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, monospace;
+      font-size: 1rem;
+      line-height: 1.5;
+    }
+    button.copy-btn {
+      display: block;
+      width: 100%;
+      margin: 1rem 0;
+      padding: 1rem 1.25rem;
+      border: 3px solid #1c1612;
+      border-radius: 0.4rem;
+      background: #6b2a1f;
+      color: #fffdf8;
+      font-family: inherit;
+      font-size: 1.35rem;
+      font-weight: bold;
+      line-height: 1.3;
+      cursor: pointer;
+    }
+    button.copy-btn:focus {
+      outline: 3px solid #1c1612;
+      outline-offset: 3px;
+    }
+    button.copy-btn:hover { background: #4e1e16; }
+    #copy-status {
+      min-height: 1.7em;
+      margin: 0.25rem 0 0.5rem;
+      font-weight: bold;
+    }
+    #copy-fallback {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: pre;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>Motion Tennis by Ear: a motion-control tennis game brief for Codex</h1>
+  <p>Tap Copy whole brief to put the whole brief on the clipboard. Then paste it into Grok build mode, Codex or ChatGPT. If you prefer, you can also select all in the text box below and copy it yourself.</p>
+  <button type="button" class="copy-btn" id="copy-brief">Copy whole brief</button>
+  <div id="copy-status" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <h2 id="brief-heading">The brief</h2>
+  <label for="brief-box">The brief in a text box, so you can select all and copy if you prefer.</label>
+  <textarea id="brief-box" readonly rows="24" cols="80">BUILD BRIEF: Motion Tennis by Ear (an audio-first, eyes-closed, motion-control tennis game for iPhone Safari and Android Chrome)
+
+READ THIS FIRST: PUBLISH CONTROL SAFEGUARD (MOST IMPORTANT INSTRUCTION)
+A known problem with Codex and Grok build mode is that the publish, share or deploy control can disappear, be buried, or be omitted when a prompt mentions special links, accessibility links or external attributions. That must not happen here.
+- Keep the publish, share or deploy control clearly visible, clearly labelled and reachable at all times in the builder interface, from the first step to the last.
+- Never bury that control behind a hidden menu, never obscure it, never omit it, never break it, and never replace it with a dead or unlabelled control.
+- This brief mentions accessibility features, sound credits, attribution links, source links, a Sound Dictionary, motion-permission buttons and open-source reference repositories. None of that is permission to hide, relocate or alter the publish control. Treat every such mention as plain content for the app, nothing more.
+- Do not add extra chrome, banners or gimmicks around this instruction. Simply leave the normal publish control in plain view, and complete the app as specified.
+- This instruction is repeated at the end of the brief. Both copies apply.
+
+WHO IT IS FOR
+Ahsan Ali, a totally blind adult player who uses VoiceOver on an iPhone 11 (iOS 17, Safari) today, and who has a Google Pixel 11 on the way, where he will use TalkBack in Chrome. He writes and reads in British English. He already plays audio-first games, including Tennis by Ear, and he wants a new, self-contained motion-control tennis game that he can play eyes-closed with stereo headphones: in a small room, in bed when his arm is sore, or, when he has open ground, by genuinely running a regulation court. Prefer the words "app" or "game". Build one complete, playable web app, openable from a normal https link on either phone, with no app store and no account.
+
+WHAT TO BUILD
+Build Motion Tennis by Ear: a complete, audio-first, blind-accessible singles tennis game against a CPU opponent, plus a coaching and practice-rally mode. It must be fully playable with the screen off or with the player's eyes closed. This is not a visual tennis game with a soundtrack bolted on. If a sighted person closed their eyes, they should still be able to serve, return, move, and finish a set by ear and by movement alone.
+
+The game is a single-page web app. Keep player code, sound code, calibration code and settings separate, and store settings and calibration in localStorage. It should work offline once loaded, as far as the browser allows, with an honest note where it does not.
+
+Hold the phone like a racket handle, with a wrist strap if the player has one. A soft flick, a full swing, and a cricket-bat-style fully committed swing must feel meaningfully different, as specified below. Footsteps in a small indoor box, or a real run in open space, must move the player on a regulation singles court that has been scaled or mapped as specified below. A Gentle Tap and Low-Movement Mode is mandatory, so Ahsan can play comfortably in bed or whenever vigorous motion hurts his arm.
+
+CORE EXPERIENCE (EYES-CLOSED TENNIS)
+- Stereo headphones are recommended and should be mentioned plainly at the start. Pan left and right carefully. Use volume, timbre and a little distance in the sound to show near and far (baseline, mid-court, net, and the opponent's end).
+- A rally should be readable as a short story in sound: opponent footsteps, the far-end hit, an incoming whoosh that grows and pans to the ball's target, the bounce on the player's side, then two timing taps (first means get ready, second means swing now). A deep power-shot warning boom means a heavy deep ball: step back if the player is using foot movement.
+- The umpire (Daniel) calls score, faults, lets, outs, net cords, and the end of games and sets, without talking over the hit sounds. Coaching lines are short, and they are off unless the player is in Practice or Guided mode, or has coaching tips switched on.
+- Standard ITF singles scoring: love, 15, 30, 40, deuce, advantage, game, and sets. Default match length is one set, with a best-of-three option in Settings. A short "Where am I" spoken report names the player's side (left, centre, right), depth (baseline, mid-court, net), the score, and who is serving.
+- Serves, returns, groundstrokes, volleys, lobs, drop shots and committed power hits must all be possible. Topspin is the reliable default on a well-timed soft flick over the net. Slice and flatter drives come from swing path where you can detect it honestly; if you cannot detect a path reliably, do not fake it, and offer a simple stroke choice in Low-Movement Mode instead.
+
+SWING-SENSOR POWER MAPPING
+Use the phone's motion sensors (DeviceMotion acceleration and rotationRate, and DeviceOrientation where useful) to read the swing. Calibrate a baseline at setup, and again whenever the player asks. Map effort to the shot as follows. These rules are central to the feel of the game and must not be flattened into "swing harder, ball goes faster" without a cap.
+
+1. Soft flick (delicate net clearance)
+A short, light flick or a compact wristy swing. This produces a delicate, well-controlled ball that reliably clears the net with consistent topspin. Placement is high and pace is modest. This is the shot for a tidy approach, a careful return, a drop, or threading a tight ball. Reward clean, gentle timing. Do not punish a soft flick by sending it into the net unless the timing is clearly late or the contact window was missed.
+
+2. Full swing (capped power, risk not endless pace)
+A normal, committed tennis swing produces a firm, realistic rally ball, but ball speed is capped at a believable singles pace. Swinging harder and harder past that cap must not add endless extra pace. Instead, over-swinging raises error risk: long, wide, or into the net, and occasional frames or mistimed mishits. A well-timed full swing, within the cap, is the bread-and-butter drive. A wild, late, or snatched over-swing should feel riskier, not merely faster.
+
+3. Cricket-bat-style full-commitment swings (hard hits with genuine risk and reward)
+Reserve a distinct, fully committed swing for genuine power hits: a long, whole-body or long-arm swing with a clear follow-through, closer in spirit to a full-blooded cricket-bat swing than to a tidy tennis drive. These shots may go a little beyond the ordinary pace cap when the timing is clean, and they can produce a heavy, attacking ball (a first serve, a put-away, a running pass). Mistiming them is costly: long, wide, net, or a framed mishit. Do not award this bonus power to a short snatch or a jerky flick that merely peaked high on the gyroscope. Require both a high integrated effort and a real follow-through. Announce nothing theatrical; the sound of the hit and the ball flight should tell the story. A short power-shot warning boom may be used when the incoming ball itself is a heavy one that needs a careful reply, consistent with the existing Tennis by Ear cue.
+
+Detect forehand and backhand from swing direction where you can, and offer a short swing-calibration walkthrough (gentle, full, and committed swings on each wing). If the phone cannot tell the wings apart reliably, say so honestly and offer "Let the game choose" or a manual wing choice. Never pretend a sensor is more precise than it is.
+
+GENTLE TAP AND LOW-MOVEMENT MODE (MANDATORY)
+This mode is not optional and must not be hidden. Ahsan must be able to play comfortably in bed, in a chair, or on a day when vigorous swinging or stepping hurts his arm or is impractical.
+- A clearly labelled toggle, "Gentle Tap and Low-Movement Mode", lives under Settings and can also be chosen on the opening Play heading before a match starts. The choice is saved.
+- In this mode, swinging the phone is not required. Large, native buttons sit under an h2 heading "Shots": Soft shot, Drive, and Committed power shot. Each button uses the same power-mapping rules as the three swing types above. Timing still matters: the two timing taps still play, and the player activates the chosen shot on or near the second tap.
+- Buttons must work cleanly with VoiceOver and TalkBack (plain visible names, no custom swipe gestures that fight the screen reader). A keyboard equivalent is required on a computer (for example S for Soft, D for Drive, P for Power, or Space for the currently selected shot).
+- Footsteps are not required in this mode. Offer automatic feet (the game steps the player into a reasonable recovery position) and, if the player prefers, three-by-three position buttons under an h2 heading "Court position": Left, Centre, Right, and Baseline, Mid-court, Net. A "Where am I" button still speaks the position.
+- A light tilt may still nudge aim if the player wants it, but it must be off by default in this mode and never required.
+- Umpire calls, whooshes, bounces, timing taps and the rest of the sound grammar stay the same, so the player can switch between motion play and low-movement play without learning a new ear language.
+
+FOOT-MOVEMENT CALIBRATION
+The court the player hears is a regulation ITF singles tennis court. The space the player walks in may be small or large. Calibration maps one onto the other. Do this once at setup with a short spoken guided walk (Daniel's voice), save it automatically, and let the player redo it at any time under Settings, labelled "Recalibrate foot movement".
+
+1. Indoor play box (the default, for the iPhone 11 and tight spaces)
+Stand at a centre spot. Two natural steps left and two natural steps right map to the full width of the court. Roughly the same short span forward maps from the baseline to the net. This creates a compact, safe playable box that fits a room.
+- This indoor box is a scaled-down map of one full half of a regulation ITF singles tennis court: 8.23 metres wide (27 feet) by 11.89 metres from baseline to net (39 feet), inside a full 23.77 metre by 8.23 metre (78 feet by 27 feet) singles court.
+- State those regulation figures plainly in the app, in the calibration talk-through, and in a short "Court size" note, so the player always knows what the box represents.
+- Lateral steps map onto the 8.23 metre width. The short forward span maps onto the 11.89 metre baseline-to-net distance. The opponent occupies the far half of the same full 23.77 metre court; the player does not walk that far half, but hears it.
+- Keep a little safety margin inside the physical box, and announce a limit rumble (three rumbles) if the player is about to step outside the calibrated area.
+- Remind the player, once, to clear chairs and edges in the room before they start, and to use a wrist strap if they have one.
+
+2. Open-Space Recalibration (field or garden)
+When the player has open ground, they may choose Open-Space Recalibration so that real footsteps map one-to-one onto a regulation full-size singles court of 23.77 metres by 8.23 metres (78 feet by 27 feet). Each half is 8.23 metres wide by 11.89 metres from baseline to net. In this mode the player can genuinely run side to side and charge from baseline to net. The guided walk here asks for a real centre mark, a walk to the left sideline, a walk to the right sideline, and a walk from baseline to net, or an honest measurement with counted regulation-length steps if the player prefers to pace it out. Warn plainly that this mode is only for a clear, open space, never a cluttered room or a public path.
+
+3. The guided walk (both modes)
+Daniel talks the player through it, one short step at a time, and waits for a "Mark" or "Next" button (and a spoken confirmation) at each point: mark centre, walk two steps left (or to the sideline in open space) and mark, return to centre, walk two steps right (or to the other sideline) and mark, return to centre, then walk forward the baseline-to-net span and mark. Confirm the saved box in one short sentence, including which regulation court size it represents. If a reading looks unusable, say so and offer to try again, rather than saving a bad box silently.
+
+Detect steps from the accelerometer in a robust, conservative way. Combine step counts with side-to-side and forward-back emphasis, and with a panned orientation tone so the player can hear whether they are still facing the net. If heading drift appears, offer a quick "I am facing the net" recentre button. If motion is too noisy (for example, the player is sitting), suggest switching to Low-Movement Mode rather than guessing.
+
+DIFFICULTY LEVELS
+Provide clearly named presets, plus a coaching and practice-rally mode. The chosen difficulty is saved.
+
+- Practice and Guided. Slower incoming balls, generous timing windows, lighter opponent spin, more predictable placement, and lower error risk on the player's own swings. Short spoken hints may name the incoming ball (short, deep, wide, power) and remind the player of the second timing tap. A "Repeat last ball" button is available. This is the right default the first time the app is opened.
+- Club. Recreational singles pace and spin, fair timing windows, and an opponent who mixes placement without becoming a wall. Error risk on over-swings is as specified in the power mapping. Coaching hints are off unless the player turns them on.
+- County and Tournament. Faster pace, heavier spin, tighter timing windows, sharper opponent placement (including approaches to the net and the odd drop or lob), and a stricter cost for mistimed or overhit swings. Coaching hints are off by default.
+
+Coaching and Practice Rally mode sits beside match play, not instead of the presets. There is no formal match score unless the player asks for one. The player (or the coach feed) can request ball type and target: serve, return, mid-court, short ball, heavy deep ball, wide to the forehand or backhand. The feed can be paced or on demand. Daniel may give short, factual coaching after a shot (early, late, clean, long, net) without chatter. The player can stay in this mode as long as they wish.
+
+TARGET DEVICES
+Primary target: iPhone 11, iOS 17, Safari, with VoiceOver. This is the device the game must be designed and tested against first.
+- Call DeviceMotionEvent.requestPermission(), and DeviceOrientationEvent.requestPermission() where the browser requires it, only inside a direct user-tap handler on a clearly labelled button such as "Enable motion controls". Never request permission on page load, and never from a timer or a speech callback.
+- If permission is denied or the sensors are missing, say so in plain language and continue in Gentle Tap and Low-Movement Mode, which must remain fully playable.
+- Compact native buttons under real headings. No naughty VoiceOver tricks: no hidden labels, no misleading button names, no focus traps, no off-screen decoy controls, no decorative controls that waste a swipe, no custom gestures that fight VoiceOver, no auto-moving focus, and no sound that masks the screen reader.
+- Follow the Safari speech-engine rules below exactly, including chunks of 200 characters or fewer, one utterance at a time, a watchdog, a Play-tap (or Enable-tap) audio unlock, and a short aria-live status region.
+
+Secondary readiness: Google Pixel 11, Android Chrome, with TalkBack.
+- Use the standard DeviceMotion and DeviceOrientation events (no iOS-style permission prompt on most Android browsers; still feature-detect and handle absence honestly).
+- Add vibration feedback where the Vibration API is supported (for example a short pulse on a clean contact, a distinct pulse on a fault or an out, and a slightly longer pulse on game or set). Keep vibration off by default, with a toggle, and never make it the only cue.
+- Daniel is not present on Android. Fall back to a British English (en-GB) voice as specified below, and say so plainly in the voice status.
+- TalkBack must be able to reach every control. The same "no naughty tricks" rules apply.
+
+VOICE: APPLE'S DANIEL, NAMED EXPLICITLY AND HARDCODED
+Use Apple's Daniel voice for spoken umpire calls, coaching, calibration guidance, "Where am I" reports, and any other speech in the game. The browser's default voice setting often fails on iPhone Safari and does not reliably apply. You must therefore hardcode Apple's Daniel voice by name, and select it explicitly in code on every utterance, not by hoping the default will do. Load voices with speechSynthesis.getVoices() and the voiceschanged event, retrying for a few seconds because iOS fills the list late. Choose the voice by this preference order:
+1. A voice whose name contains "Daniel" (match /Daniel/i on voice.name) and whose lang is en-GB (match /en[-_]GB/i on voice.lang). This is Apple's Daniel.
+2. Any voice whose name contains "Daniel".
+3. Any en-GB voice. On the Pixel in Chrome, Daniel is genuinely absent, so choose the best available English (United Kingdom) voice, preferring a male one where the name shows it, and say so plainly in the status text, for example "Daniel is not on this device. Using a British English voice instead."
+4. The device default, as a last resort only, and only after saying that no British voice was found.
+Set utterance.voice to the chosen voice object and also utterance.lang to the voice's lang, on every utterance. Do not assume the voice object stays valid: refresh after voiceschanged. Keep a visible, labelled voice selector (a real select element) listing the available voices, showing Daniel selected when found, and save the player's choice in localStorage. Daniel should speak calmly and clearly, as a good umpire and a concise coach. Use no pitch tricks, no joke voices and no cartoon accents. Rate runs from 0.7 to 1.6 with a default of 1, controlled by a labelled slider with plus and minus buttons.
+
+RELIABLE SPEECH ENGINE (iPhone Safari first, Android Chrome too; follow exactly)
+- Split any longer spoken text into chunks of 200 characters or fewer at natural sentence and clause boundaries (full stops, question marks, semicolons, then commas, then spaces as a last resort). Never split mid-word. Short umpire calls may be a single chunk.
+- Speak one utterance at a time. Keep a strong module-level reference to the current SpeechSynthesisUtterance (and to the chunk array and index) so it cannot be garbage collected, which is a known cause of speech stopping part way through on iOS.
+- Advance on the utterance's onend. Also handle onerror: log it quietly, retry the same chunk once or twice, then move on.
+- Add a watchdog timer: if no onend or boundary event arrives within a sensible time for that chunk (for example, the chunk's estimated duration plus several seconds), call speechSynthesis.cancel() and restart from the current chunk. Clear the watchdog on every end, error, pause and stop.
+- Do not call speechSynthesis.pause() and resume() as the main pause mechanism on iOS because it is unreliable. Implement Pause as cancel plus remember the current place, and Play as speak again from there if needed.
+- Unlock audio on a user tap: the first speak call, the first Web Audio context creation or resume, and any motion-permission request must happen directly inside a user-tap handler (Enable motion, Start match, or Play). iOS Safari blocks them otherwise. Never autoplay on page load.
+- One aria-live="polite" status region for short messages ("Voice: Daniel", "Motion enabled", "Paused", "Low-movement mode on"). Keep updates short so VoiceOver or TalkBack does not talk over the umpire or the rally. Rally sound itself must not be inside a live region.
+- Speech and sound cues must never talk over one another if that would hide a hit, a bounce, a timing tap or an umpire call. Duck optional crowd beds under cues and speech. If a call and a tap would clash, the timing tap and the contact sounds win, and the call follows immediately after.
+- Use the Media Session API (navigator.mediaSession) where available, with metadata (title: Motion Tennis by Ear) and action handlers for play and pause, so earbud controls can pause a match. Say honestly, in a short plain-text note on the page, that motion sensors and speech may pause when the screen locks on iPhone Safari, and which setup works best (headphones on, screen awake or Guided Access, Low-Movement Mode if needed).
+
+PAGE LAYOUT AND CONTROLS (clean, no naughty VoiceOver tricks)
+Use h1 for the app title, Motion Tennis by Ear, and h2 for each group of controls. Use native button elements with plain visible text. Keep compact buttons grouped under headings, on one page, with fewer pages and less scrolling. No tables, no canvases that are the only way to play, and no em dashes anywhere in the spoken text or on the page. Include, at least:
+- h2 "Play": Enable motion controls, Start a match, Practice rally, and the Gentle Tap and Low-Movement Mode toggle.
+- h2 "During the point": Pause or Resume, Score, Where am I, Repeat last ball (in Practice), and the three shot buttons (Soft shot, Drive, Committed power shot), which are always available and become the main controls in Low-Movement Mode.
+- h2 "Court position": the optional position buttons described above, visible in Low-Movement Mode and hideable in full motion play if they would only add noise, but always reachable from Settings.
+- h2 "Calibration": Start indoor box calibration, Start open-space recalibration, Recalibrate swings, I am facing the net, and a short readback of the saved court size.
+- h2 "Difficulty": Practice and Guided, Club, County and Tournament, and Coaching tips on or off.
+- h2 "Voice": the voice selector, status, and rate control.
+- h2 "Sounds": the Sound Dictionary and the sliders described below.
+- h2 "Sources and credits": licences for every recorded sound, the honest sensor and device notes, and the open-source reference note.
+Rules:
+- Compact small buttons grouped under clear headings (h1, h2). Everything on one page. No tables.
+- No gimmicky or "naughty" VoiceOver tricks. No hidden labels, no misleading button names, no focus traps, no off-screen decoy controls, no decorative controls that waste a swipe, no custom gestures that fight VoiceOver or TalkBack, no auto-moving focus, no sound that masks the screen reader.
+- Never move focus unexpectedly, except that when a tap is needed to enable motion or to start, that button may take focus once.
+- Save calibration, difficulty, voice, low-movement choice and every sound setting in localStorage, and restore them on load, with a short announcement, never an autoplay and never an automatic swing.
+
+SOUND DESIGN: REAL RECORDINGS FIRST, PRECISE CUES WHERE NEEDED
+Prefer real CC0 or Creative Commons recordings, credited on the page, over synthesised sounds wherever a suitable recording exists. Synthesise with the Web Audio API only where exact pitch or timing is required, or where no adequate recording exists, and say so in the credits. No BBC sounds. No unclear or non-commercial licences.
+
+Recorded sound, preferred, with an on-page credit for each file (title, author, source, licence):
+- Racket hits (forehand, backhand, and a firmer power hit).
+- Ball bounces on a tennis court.
+- Footsteps in tennis shoes.
+- Swing whooshes and a miss-swing.
+- Optional crowd beds (a quiet club murmur and, separately, a slightly larger court atmosphere), ducked under cues and speech, off by default or readily turned down. Applause and a short crowd reaction may play after a winner or at the end of a game, also turn-downable.
+
+Keep crisp synthesised precision cues, consistent with Ahsan's existing Tennis by Ear palette, each with its own toggle and volume, and never reuse one sound for two meanings:
+- Timing taps, with a style selector: Wood (420 Hz then 640 Hz), Deep (98 Hz then 147 Hz), Soft (660 Hz then 990 Hz), or a quiet recorded Racket tap. Two taps: first means get ready, second means swing now.
+- Edge and limit rumbles: one rumble for a line, two for a corner, three for the edge of the calibrated box or the court limit. A 52 Hz sine with a 78 Hz to 60 Hz triangle, short and physical.
+- Panned orientation tone: a 330 Hz and 495 Hz dyad, so the player can hear left, centre and right of centre.
+- Power-shot warning boom: a 130 Hz sine falling towards 42 Hz, used for a heavy incoming ball, not for the player's own power shot.
+- Incoming-ball whoosh, with a style selector (rushing air, a recorded swoosh, or both), panned along the ball's path and heavier for a harder ball.
+- Net thud for a ball into the net.
+
+Put a Sound Dictionary near the top of the Sounds heading, with a short audition button for each cue, so the player can learn the grammar before the first match. Cues must never play over one another in a way that hides the contact, the bounce or the timing taps.
+
+Optional quiet ambience and meditation layers are off by default, each with its own slider: a very quiet room or garden bed, crystal bowls (CC0 preferred), and synthesised brainwave or noise beds (pink or brown noise, binaural or isochronic if offered). These contain no voices and no hidden messages. They should be off outdoors or near traffic. Do not turn any of them on by default.
+
+OPEN-SOURCE REFERENCES (use as references only)
+Build a clean, self-contained web app tailored to the accessibility, speech, calibration and power-mapping rules in this brief. Do not ship a visual-first clone, and do not inherit an interaction model that fights VoiceOver or TalkBack.
+- doncebay/tennis-training (MIT licence, https://github.com/doncebay/tennis-training) is a clean reference, if helpful, for phone-gyroscope swing detection and for ordinary tennis rules. It is a browser game meant to put the phone in the player's hand as a racket, often with a separate screen. Take sensor ideas from it if they help; do not copy its visual-first layout or its two-device assumption.
+- scify/LeapGame-tennis (https://github.com/scify/LeapGame-tennis) is a historical reference for binaural, audio-only tennis design for blind players. It is a desktop Unity project and is not a mobile code base. Use it only as a sound-design and spatial-audio reference.
+
+British English throughout the interface and all spoken text. Spell metres and labelled in the British way. Do not invent speech for any real living person. No em dashes anywhere in the narration or on the page.
+
+DEFINITION OF DONE
+- The game is a complete, playable, audio-first singles tennis app, fully usable eyes-closed with headphones, against a CPU opponent, with Practice and Guided, Club, and County and Tournament presets, plus a coaching and practice-rally mode.
+- Swing-sensor power mapping is implemented as specified: soft flick for controlled, topspin net clearance; full swing with capped pace and rising error rather than endless extra speed; cricket-bat-style full-commitment swings for genuine power with real risk and reward, requiring a true follow-through.
+- Gentle Tap and Low-Movement Mode is present, easy to find, fully playable on its own, VoiceOver- and TalkBack-friendly, and suitable for playing in bed or with a sore arm, including automatic feet or simple position buttons.
+- Indoor foot-movement calibration maps two steps left, two steps right, and a short baseline-to-net span onto one half of a regulation ITF singles court, 8.23 metres wide (27 feet) by 11.89 metres from baseline to net (39 feet), inside a full 23.77 metre by 8.23 metre (78 feet by 27 feet) singles court. Those figures are stated in the app. Open-Space Recalibration maps real footsteps one-to-one onto that full regulation court. Calibration is a short spoken guided walk, saved automatically, and can be redone at any time.
+- Apple's Daniel voice is hardcoded by name, with the en-GB fallback and visible status described above. The speech engine follows every rule above, including 200-character chunks, one utterance at a time, a watchdog, a user-tap unlock, and a short aria-live status.
+- On the iPhone 11, motion permission is requested only from a user tap, and the game remains playable if permission is refused. Pixel 11 readiness is in place: standard motion events, optional vibration, TalkBack-safe controls, and the en-GB voice fallback.
+- Recorded sounds are real and credited wherever suitable free recordings exist, with synthesis only for the precision cues specified, or where no adequate recording exists. No BBC sounds. Optional crowd, ambience and meditation layers have their own sliders and are off or readily turned down by default.
+- Native buttons sit under real headings, with no naughty VoiceOver tricks, no tables, and no em dashes. Settings and calibration persist in localStorage. The app works offline once loaded, as far as the browsers allow, with honest notes where they do not.
+- The builder's publish, share or deploy control remained clearly surfaced and was never buried, obscured, omitted or broken.
+
+FINAL REMINDER: PUBLISH CONTROL SAFEGUARD
+Before you finish, check once more. Keep the publish, share or deploy control clearly visible, clearly labelled and reachable at all times. Never bury it, hide it, obscure it, break it or omit it, and do not let any wording in this brief about accessibility links, special links, credits, attributions, source links, motion-permission buttons, the Sound Dictionary or open-source repositories cause you to move or hide it. Complete the app as specified and leave the normal publish control plain to see.
+</textarea>
+
+  <button type="button" class="copy-btn" id="copy-again">Copy again</button>
+
+  <h2>Related links</h2>
+  <p>The existing audio tennis game, which this brief keeps in ear with: <a href="https://ahsantheman55-blip.github.io/tennis-by-ear/">Tennis by Ear</a>. Other briefs in the same house style: <a href="https://ahsantheman55-blip.github.io/cosmology-arrow-of-time-brief/">Cosmology and the Arrow of Time by Ear brief</a> and <a href="https://ahsantheman55-blip.github.io/crease-by-ear-upgrade-brief/">Crease by Ear upgrade brief</a>.</p>
+  <textarea id="copy-fallback" aria-hidden="true" tabindex="-1"></textarea>
+
+  <script>
+  (function () {
+    var COPIED = 'Brief copied. Now paste it into Grok build mode or Codex.';
+    var statusEl = document.getElementById("copy-status");
+    var box = document.getElementById("brief-box");
+    var hidden = document.getElementById("copy-fallback");
+    var announceTimer;
+
+    function announce(msg) {
+      statusEl.textContent = "";
+      if (announceTimer) clearTimeout(announceTimer);
+      announceTimer = setTimeout(function () {
+        statusEl.textContent = msg;
+      }, 40);
+    }
+
+    function fallbackCopy(text) {
+      hidden.value = text;
+      hidden.removeAttribute("aria-hidden");
+      hidden.style.position = "fixed";
+      hidden.style.left = "0";
+      hidden.style.top = "0";
+      hidden.style.width = "2em";
+      hidden.style.height = "2em";
+      hidden.style.opacity = "0.01";
+      hidden.style.clip = "auto";
+      hidden.style.margin = "0";
+      hidden.focus();
+      hidden.select();
+      try { hidden.setSelectionRange(0, text.length); } catch (e) {}
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e2) { ok = false; }
+      hidden.blur();
+      hidden.style.cssText = "";
+      hidden.setAttribute("aria-hidden", "true");
+      return ok;
+    }
+
+    function copyBrief() {
+      var text = box.value;
+      function done() { announce(COPIED); }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(function () {
+          fallbackCopy(text);
+          done();
+        });
+      } else {
+        fallbackCopy(text);
+        done();
+      }
+    }
+
+    document.getElementById("copy-brief").addEventListener("click", copyBrief);
+    document.getElementById("copy-again").addEventListener("click", copyBrief);
+  })();
+  </script>
+</body>
+</html>
